@@ -1,0 +1,7 @@
+/week4/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.sql
